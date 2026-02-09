@@ -18,13 +18,19 @@ t5-base
 
 Evaluation Criteria
 Criterion	Description	Type
+
 ROUGE-1	Unigram overlap score	Benefit
+
 ROUGE-2	Bigram overlap score	Benefit
+
 ROUGE-L	Longest common subsequence	Benefit
+
 Inference Time (ms)	Average prediction time	Cost
+
 Model Size (MB)	Storage requirement	Cost
 
 Benefit criteria: Higher values are better
+
 Cost criteria: Lower values are better
 
 
@@ -61,9 +67,13 @@ Based on the computed TOPSIS scores, the models are ranked from best to worst
 
 Technologies Used
 Python
+
 NumPy
+
 Pandas
+
 Matplotlib
+
 Google Colab
 
 
